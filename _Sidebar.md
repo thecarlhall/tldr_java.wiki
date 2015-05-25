@@ -1,5 +1,4 @@
-## The Language
-*Language components to begin reading and writing Java.*
+### The Language
 
 1. Classes
 1. Methods
@@ -20,8 +19,7 @@
 	1. java.util.function package
 	1. Streams
 
-## Standards and Practices
-*Actual and de facto standards used in the Java ecosystem.*
+### Standards and Practices
 
 1. JCP & JSRs
 1. JavaDoc
@@ -31,8 +29,7 @@
 	1. Enterprise Java Beans
 1. JDBC
 
-## Frameworks, Libaries, Tools
-*Explore common and popular tools requested by employers.*
+### Frameworks, Libaries, Tools
 
 1. Build Systems
 	1. Ant
@@ -49,8 +46,7 @@
 1. Spring
 1. OSGi
 
-## Web Applications
-*Building a web application with and without war files.*
+### Web Applications
 
 1. Using WARs
 	1. web.xml
