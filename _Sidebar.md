@@ -3,7 +3,7 @@
 1. Classes
 1. Methods
 1. Primitives, objects, arrays
-1. Autoboxing
+1. Primitive wrappers and autoboxing
 1. Collections
 1. Generics
 1. Interfaces and abstract classes
