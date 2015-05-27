@@ -4,12 +4,11 @@
 1. Methods
 1. Primitives, objects, arrays
 1. Autoboxing
-1. Pass by value; pass by reference
+1. Collections
+1. Generics
 1. Interfaces and abstract classes
 1. Instance vs. static
 1. Scopes (public, private, protected, package)
-1. Collections
-1. Generics
 1. Threads and executor framework
 1. Java 8 Features
 	1. Interface with default methods
