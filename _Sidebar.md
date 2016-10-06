@@ -9,6 +9,9 @@
 1. Interfaces and abstract classes
 1. Instance vs. static
 1. Scopes (public, private, protected, package)
+1. Collections
+1. Generics
+1. Enums
 1. Threads and executor framework
 1. Java 8 Features
 	1. Interface with default methods
